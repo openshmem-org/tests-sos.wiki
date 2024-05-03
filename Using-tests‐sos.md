@@ -1,6 +1,6 @@
 Welcome to the `tests-sos` wiki!
 
-The `tests-sos` repository is a collection of tests that originated from the [Sandia OpenSHMEM](github.com/Sandia-OpenSHMEM/SOS) (SOS) project.  It contains unit, app, performance, shmemx, and spec-example tests, each in a respective directory inside `tests-sos/test`.
+The `tests-sos` repository is a collection of tests that originated from the [Sandia OpenSHMEM](github.com/Sandia-OpenSHMEM/SOS) (SOS) project.  It contains unit tests, shmemx (extension) tests, application examples, performance microbenchmarks, and specification examples, each residing in its own sub-directory within `tests-sos/test`.
 
 A primary goal of the OpenSHMEM community is to ensure compliance with the [latest API specification](http://openshmem.org/site/Specification). To support this goal, the "tests-sos" repository, which contains test suites useful for verifying any OpenSHMEM-compliant implementation, has been transferred to the official openshmem-org GitHub organization. As of May 2024, this repository is now incorporated as a Git submodule within the SOS project and can be similarly integrated into other OpenSHMEM implementations. This change facilitates consistent testing and validation across different OpenSHMEM projects.
 
